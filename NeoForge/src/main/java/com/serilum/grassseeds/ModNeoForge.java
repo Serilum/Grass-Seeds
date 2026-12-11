@@ -1,7 +1,7 @@
 package com.serilum.grassseeds;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.grassseeds.neoforge.events.NeoForgeGrassEvent;
 import com.serilum.grassseeds.util.Reference;
 import net.neoforged.neoforge.common.NeoForge;
